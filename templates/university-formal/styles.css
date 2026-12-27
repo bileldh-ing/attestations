@@ -1,0 +1,16 @@
+.uf { position:absolute; inset:0; font-family:'Source Sans 3', sans-serif; color:#183b56; font-size:11.5pt; }
+.uf-band { display:flex; align-items:center; gap:8mm; background:#183b56; color:#fff; padding:12mm 18mm; }
+.uf .logo { width:30mm; height:18mm; object-fit:contain; background:#fff; border-radius:2mm; padding:1.5mm; }
+.uf-inst { font-family:'Lora', serif; font-size:16pt; font-weight:700; } .uf-sub { opacity:.8; font-size:10pt; margin-top:1mm; }
+.uf-body { padding:16mm 22mm 0; }
+.uf-kicker { text-transform:uppercase; letter-spacing:.14em; font-size:8pt; color:#1769aa; font-weight:700; }
+.uf .serial { color:#183b56; letter-spacing:normal; }
+.uf h1 { font-family:'Lora', serif; font-size:26pt; margin:4mm 0 10mm; color:#183b56; }
+.uf-name { font-family:'Lora', serif; font-size:22pt; font-weight:700; color:#1769aa; height:13mm; margin:2mm 0 8mm; border-bottom:.4mm solid #d6e2ec; }
+.uf-facts { width:100%; border-collapse:collapse; margin:0 0 8mm; }
+.uf-facts th { text-align:left; width:52mm; font-weight:600; color:#58718a; padding:2.2mm 0; border-bottom:.3mm solid #edf3f8; }
+.uf-facts td { padding:2.2mm 0; border-bottom:.3mm solid #edf3f8; font-weight:600; }
+.uf-date { margin-top:10mm; text-align:right; }
+.uf-foot { position:absolute; left:22mm; right:22mm; bottom:14mm; display:flex; justify-content:space-between; align-items:flex-end; }
+.uf .qr { width:24mm; height:24mm; } .uf-sig { text-align:center; font-weight:600; } .uf-sig span { display:block; margin-bottom:2mm; }
+.uf .sig-img { width:46mm; height:22mm; object-fit:contain; } .uf .stamp { width:28mm; height:28mm; object-fit:contain; }

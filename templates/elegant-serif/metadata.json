@@ -1,0 +1,46 @@
+{
+  "id": "elegant-serif",
+  "name": "Elegant Serif",
+  "version": "1.0.0",
+  "description": "Mise en page éditoriale : grande capitale ornée, texte en Cormorant et marges généreuses.",
+  "category": "Prestige",
+  "tags": [
+    "élégant",
+    "éditorial",
+    "serif"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "ETABLISSEMENT",
+    "CIVILITE",
+    "PRENOM",
+    "NOM",
+    "SPECIALITE",
+    "ANNEE_UNIVERSITAIRE",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE",
+    "NUMERO_ATTESTATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Cormorant Garamond",
+    "Inter",
+    "Great Vibes"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 16
+}

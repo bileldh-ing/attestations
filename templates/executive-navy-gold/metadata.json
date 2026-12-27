@@ -1,0 +1,43 @@
+{
+  "id": "executive-navy-gold",
+  "name": "Executive Navy & Gold",
+  "version": "1.0.0",
+  "description": "Fond marine profond, filets dorés et sceau central : idéal pour distinctions et diplômes d'exécutifs.",
+  "category": "Prestige",
+  "tags": [
+    "prestige",
+    "or",
+    "exécutif"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "DATE_GENERATION",
+    "SIGNATAIRE",
+    "NUMERO_ATTESTATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Playfair Display",
+    "Cormorant Garamond",
+    "Inter",
+    "Cinzel"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 4
+}

@@ -1,0 +1,46 @@
+{
+  "id": "professional-qualification",
+  "name": "Professional Qualification",
+  "version": "1.0.0",
+  "description": "Certification professionnelle : grille de référentiel, numéro de qualification et validité.",
+  "category": "Formation",
+  "tags": [
+    "qualification",
+    "certification",
+    "référentiel"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "NUMERO_ATTESTATION",
+    "FORMATION",
+    "CIVILITE",
+    "PRENOM",
+    "NOM",
+    "CIN",
+    "ETABLISSEMENT",
+    "MENTION",
+    "DUREE",
+    "DATE_GENERATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter",
+    "Lora"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 11
+}

@@ -1,0 +1,48 @@
+{
+  "id": "landscape-institutional",
+  "name": "Landscape Institutional",
+  "version": "1.0.0",
+  "description": "Format paysage administratif : armoiries/logo centrés, double colonne de signatures (direction et scolarité).",
+  "category": "Institutionnel",
+  "tags": [
+    "institutionnel",
+    "administration",
+    "double signature"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "ETABLISSEMENT",
+    "NUMERO_ATTESTATION",
+    "CIVILITE",
+    "PRENOM",
+    "NOM",
+    "CIN",
+    "CLASSE",
+    "SPECIALITE",
+    "ANNEE_UNIVERSITAIRE",
+    "MENTION",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Lora",
+    "Source Sans 3"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 20
+}

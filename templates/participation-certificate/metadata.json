@@ -1,0 +1,44 @@
+{
+  "id": "participation-certificate",
+  "name": "Participation Certificate",
+  "version": "1.0.0",
+  "description": "Certificat de participation chaleureux : en-tête en vague, rubans de couleur et texte centré.",
+  "category": "Événement",
+  "tags": [
+    "participation",
+    "événement",
+    "étudiants"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "NUMERO_ATTESTATION",
+    "PRENOM",
+    "NOM",
+    "EVENEMENT",
+    "ETABLISSEMENT",
+    "DATE_DEBUT",
+    "LIEU",
+    "SIGNATAIRE",
+    "DATE_GENERATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Playfair Display",
+    "Source Sans 3"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 13
+}

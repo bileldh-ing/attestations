@@ -1,0 +1,46 @@
+{
+  "id": "premium-ivory",
+  "name": "Premium Ivory",
+  "version": "1.0.0",
+  "description": "Fond ivoire chaleureux, cadre fin bordeaux et typographie Playfair pour un rendu haut de gamme.",
+  "category": "Prestige",
+  "tags": [
+    "ivoire",
+    "élégant",
+    "prestige"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "ETABLISSEMENT",
+    "CIVILITE",
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "ANNEE_UNIVERSITAIRE",
+    "MENTION",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE",
+    "NUMERO_ATTESTATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Playfair Display",
+    "Inter"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 6
+}

@@ -1,0 +1,18 @@
+.dv { position:absolute; inset:0; display:flex; font-family:'Inter', sans-serif; color:#183b56; background:#fff; }
+.dv-main { flex:1; padding:18mm 20mm; position:relative; }
+.dv-head { display:flex; justify-content:space-between; align-items:center; }
+.dv .logo { width:38mm; height:16mm; object-fit:contain; object-position:left; }
+.dv-pill { font-size:9pt; font-weight:700; color:#14532d; background:#e8f5ee; border:.3mm solid #b7e1c6; padding:1.8mm 4mm; border-radius:20mm; }
+.dv-k { margin-top:14mm; font-size:9pt; text-transform:uppercase; letter-spacing:.24em; color:#1769aa; font-weight:700; }
+.dv h1 { font-size:24pt; margin:2mm 0 10mm; font-weight:700; line-height:1.2; }
+.dv-pre { margin:0; color:#58718a; }
+.dv-name { font-size:32pt; font-weight:800; letter-spacing:-.02em; height:16mm; margin:2mm 0 4mm; }
+.dv-desc { font-size:12pt; line-height:1.6; max-width:160mm; margin:0; }
+.dv-foot { position:absolute; left:20mm; bottom:16mm; display:flex; align-items:flex-end; gap:8mm; }
+.dv-sig { text-align:center; font-size:10pt; font-weight:600; } .dv-sig span { display:block; border-top:.3mm solid #183b56; padding-top:1mm; }
+.dv .sig-img { width:46mm; height:18mm; object-fit:contain; } .dv .stamp { width:26mm; height:26mm; object-fit:contain; }
+.dv-side { width:82mm; background:#edf3f8; border-left:.4mm solid #d6e2ec; padding:18mm 10mm; display:flex; flex-direction:column; gap:6mm; }
+.dv-qrbox { background:#fff; border:.4mm solid #d6e2ec; border-radius:3mm; padding:4mm; display:grid; place-items:center; }
+.dv .qr { width:48mm; height:48mm; }
+.dv-auth { font-size:9.5pt; line-height:1.5; color:#4a6378; } .dv-auth b { display:block; color:#183b56; font-size:11pt; margin-bottom:1mm; }
+.dv-id span { display:block; font-size:7.5pt; text-transform:uppercase; letter-spacing:.14em; color:#58718a; } .dv-id b { font-size:11pt; font-family:'DejaVu Sans Mono', monospace; }

@@ -1,0 +1,12 @@
+services:
+  app:
+    environment:
+      APP_ENV: development
+  auth:
+    environment:
+      APP_ENV: development
+  caddy:
+    ports:
+      - "8080:80"
+    volumes:
+      - ./deploy/Caddyfile.local:/etc/caddy/Caddyfile:ro

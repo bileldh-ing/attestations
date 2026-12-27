@@ -1,0 +1,46 @@
+{
+  "id": "corporate-completion",
+  "name": "Corporate Completion",
+  "version": "1.0.0",
+  "description": "Gabarit entreprise : en-tête bicolore, résumé du parcours en encadré et pied de page institutionnel.",
+  "category": "Entreprise",
+  "tags": [
+    "entreprise",
+    "formation interne",
+    "RH"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "ENTREPRISE",
+    "CIVILITE",
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "DUREE",
+    "DATE_DEBUT",
+    "DATE_FIN",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE",
+    "NUMERO_ATTESTATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 7
+}

@@ -1,0 +1,44 @@
+{
+  "id": "technical-bootcamp",
+  "name": "Technical Bootcamp",
+  "version": "1.0.0",
+  "description": "Esthétique « terminal » imprimable : fond clair, accents monospace et liste de modules validés.",
+  "category": "Formation",
+  "tags": [
+    "bootcamp",
+    "tech",
+    "numérique"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "NUMERO_ATTESTATION",
+    "FORMATION",
+    "PRENOM",
+    "NOM",
+    "DUREE",
+    "MENTION",
+    "DATE_GENERATION",
+    "ETABLISSEMENT",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter",
+    "Oswald"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 15
+}

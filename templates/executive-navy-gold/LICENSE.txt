@@ -1,0 +1,14 @@
+Modèle original « Executive Navy & Gold »
+Conçu spécifiquement pour la plateforme « Publipostage d'attestations » (2026).
+
+Statut : œuvre originale, sans reprise de code, d'image ou de mise en page tierce.
+Licence : LicenseRef-Project-Original — droits d'usage, de modification et de
+redistribution accordés au propriétaire du projet et à ses utilisateurs, y compris
+pour un usage commercial.
+
+Polices utilisées (fournies localement dans static/fonts, SIL Open Font License 1.1) :
+  - Playfair Display
+  - Cormorant Garamond
+  - Inter
+  - Cinzel
+Les ornements sont réalisés en CSS pur ; aucune image externe n'est utilisée.

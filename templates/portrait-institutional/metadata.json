@@ -1,0 +1,46 @@
+{
+  "id": "portrait-institutional",
+  "name": "Portrait Institutional",
+  "version": "1.0.0",
+  "description": "Document administratif portrait conforme : en-tête ministériel, objet, corps numéroté et visa.",
+  "category": "Institutionnel",
+  "tags": [
+    "institutionnel",
+    "administratif",
+    "attestation de travail"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "ETABLISSEMENT",
+    "NUMERO_ATTESTATION",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE",
+    "CIVILITE",
+    "NOM",
+    "PRENOM",
+    "CIN",
+    "FONCTION",
+    "DATE_DEBUT"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Lora",
+    "Source Sans 3"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 21
+}

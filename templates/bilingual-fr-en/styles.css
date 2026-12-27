@@ -1,0 +1,14 @@
+.be { position:absolute; inset:0; display:flex; font-family:'Inter', sans-serif; color:#183b56; }
+.be-left { width:58mm; background:#183b56; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:16mm 0; }
+.be .logo { width:40mm; height:20mm; object-fit:contain; background:#fff; border-radius:2mm; padding:1.5mm; }
+.be-vert { writing-mode:vertical-rl; transform:rotate(180deg); color:#9cc3e3; font-size:11pt; letter-spacing:.4em; font-weight:700; }
+.be .qr { width:28mm; height:28mm; background:#fff; padding:1.2mm; }
+.be-main { flex:1; padding:18mm 22mm 16mm; position:relative; }
+.be h1 { font-family:'Playfair Display', serif; font-size:30pt; margin:0; } .be h2 { font-family:'Playfair Display', serif; font-style:italic; font-weight:400; font-size:17pt; color:#1769aa; margin:1mm 0 10mm; }
+.be-pre { margin:0; color:#58718a; font-size:11pt; }
+.be-name { font-size:32pt; font-weight:700; height:16mm; margin:2mm 0 6mm; border-bottom:.5mm solid #1769aa; }
+.be-cols { display:grid; grid-template-columns:1fr 1fr; gap:10mm; font-size:12pt; line-height:1.55; } .be-cols p { margin:0; } .be-cols .en { color:#4a6378; font-style:italic; }
+.be-foot { position:absolute; left:22mm; right:22mm; bottom:16mm; display:flex; align-items:flex-end; gap:10mm; }
+.be-m b, .be-sig b { display:block; font-size:11pt; } .be-m span, .be-sig span { font-size:7.5pt; text-transform:uppercase; letter-spacing:.12em; color:#58718a; }
+.be-sig { margin-left:auto; text-align:center; } .be-sig b { border-top:.3mm solid #183b56; padding-top:1mm; }
+.be .sig-img { width:44mm; height:16mm; object-fit:contain; } .be .stamp { width:26mm; height:26mm; object-fit:contain; }

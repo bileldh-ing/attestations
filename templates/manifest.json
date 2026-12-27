@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "count": 24,
+  "templates": [
+    {
+      "id": "academic-classic",
+      "name": "Academic Classic",
+      "category": "Académique",
+      "orientation": "portrait",
+      "path": "academic-classic/"
+    },
+    {
+      "id": "university-formal",
+      "name": "University Formal",
+      "category": "Académique",
+      "orientation": "portrait",
+      "path": "university-formal/"
+    },
+    {
+      "id": "minimal-blue",
+      "name": "Minimal Blue",
+      "category": "Moderne",
+      "orientation": "landscape",
+      "path": "minimal-blue/"
+    },
+    {
+      "id": "executive-navy-gold",
+      "name": "Executive Navy & Gold",
+      "category": "Prestige",
+      "orientation": "landscape",
+      "path": "executive-navy-gold/"
+    },
+    {
+      "id": "modern-geometric",
+      "name": "Modern Geometric",
+      "category": "Moderne",
+      "orientation": "landscape",
+      "path": "modern-geometric/"
+    },
+    {
+      "id": "premium-ivory",
+      "name": "Premium Ivory",
+      "category": "Prestige",
+      "orientation": "portrait",
+      "path": "premium-ivory/"
+    },
+    {
+      "id": "corporate-completion",
+      "name": "Corporate Completion",
+      "category": "Entreprise",
+      "orientation": "portrait",
+      "path": "corporate-completion/"
+    },
+    {
+      "id": "training-achievement",
+      "name": "Training Achievement",
+      "category": "Formation",
+      "orientation": "landscape",
+      "path": "training-achievement/"
+    },
+    {
+      "id": "workshop-attendance",
+      "name": "Workshop Attendance",
+      "category": "Événement",
+      "orientation": "landscape",
+      "path": "workshop-attendance/"
+    },
+    {
+      "id": "internship-certificate",
+      "name": "Internship Certificate",
+      "category": "Entreprise",
+      "orientation": "portrait",
+      "path": "internship-certificate/"
+    },
+    {
+      "id": "professional-qualification",
+      "name": "Professional Qualification",
+      "category": "Formation",
+      "orientation": "portrait",
+      "path": "professional-qualification/"
+    },
+    {
+      "id": "excellence-award",
+      "name": "Excellence Award",
+      "category": "Prestige",
+      "orientation": "landscape",
+      "path": "excellence-award/"
+    },
+    {
+      "id": "participation-certificate",
+      "name": "Participation Certificate",
+      "category": "Événement",
+      "orientation": "landscape",
+      "path": "participation-certificate/"
+    },
+    {
+      "id": "scientific-conference",
+      "name": "Scientific Conference",
+      "category": "Événement",
+      "orientation": "portrait",
+      "path": "scientific-conference/"
+    },
+    {
+      "id": "technical-bootcamp",
+      "name": "Technical Bootcamp",
+      "category": "Formation",
+      "orientation": "landscape",
+      "path": "technical-bootcamp/"
+    },
+    {
+      "id": "elegant-serif",
+      "name": "Elegant Serif",
+      "category": "Prestige",
+      "orientation": "portrait",
+      "path": "elegant-serif/"
+    },
+    {
+      "id": "contemporary-gradient",
+      "name": "Contemporary Gradient",
+      "category": "Moderne",
+      "orientation": "landscape",
+      "path": "contemporary-gradient/"
+    },
+    {
+      "id": "bilingual-fr-ar",
+      "name": "Bilingual French / Arabic",
+      "category": "Bilingue",
+      "orientation": "portrait",
+      "path": "bilingual-fr-ar/"
+    },
+    {
+      "id": "bilingual-fr-en",
+      "name": "Bilingual French / English",
+      "category": "Bilingue",
+      "orientation": "landscape",
+      "path": "bilingual-fr-en/"
+    },
+    {
+      "id": "landscape-institutional",
+      "name": "Landscape Institutional",
+      "category": "Institutionnel",
+      "orientation": "landscape",
+      "path": "landscape-institutional/"
+    },
+    {
+      "id": "portrait-institutional",
+      "name": "Portrait Institutional",
+      "category": "Institutionnel",
+      "orientation": "portrait",
+      "path": "portrait-institutional/"
+    },
+    {
+      "id": "heritage-ornamental",
+      "name": "Heritage Ornamental Border",
+      "category": "Prestige",
+      "orientation": "landscape",
+      "path": "heritage-ornamental/"
+    },
+    {
+      "id": "modern-monochrome",
+      "name": "Modern Monochrome",
+      "category": "Moderne",
+      "orientation": "portrait",
+      "path": "modern-monochrome/"
+    },
+    {
+      "id": "digital-verified",
+      "name": "Digital Verified Certificate",
+      "category": "Numérique",
+      "orientation": "landscape",
+      "path": "digital-verified/"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+	auto_https off
+	servers {
+		trusted_proxies static private_ranges
+	}
+}
+
+http://:80 {
+	encode zstd gzip
+
+	request_body {
+		max_size 30MB
+	}
+
+	handle /auth/* {
+		reverse_proxy auth:8000
+	}
+
+	handle {
+		reverse_proxy app:8501
+	}
+}

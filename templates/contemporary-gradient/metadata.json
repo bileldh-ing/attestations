@@ -1,0 +1,41 @@
+{
+  "id": "contemporary-gradient",
+  "name": "Contemporary Gradient",
+  "version": "1.0.0",
+  "description": "Dégradé bleu imprimable (couleurs franches, fond blanc pour le texte), carte flottante et nom imposant.",
+  "category": "Moderne",
+  "tags": [
+    "dégradé",
+    "moderne",
+    "print-safe"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "ETABLISSEMENT",
+    "DATE_GENERATION",
+    "NUMERO_ATTESTATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Montserrat"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 17
+}

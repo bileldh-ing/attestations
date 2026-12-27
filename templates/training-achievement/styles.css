@@ -1,0 +1,17 @@
+.ta { position:absolute; inset:0; display:flex; font-family:'Source Sans 3', sans-serif; color:#183b56; }
+.ta-left { width:82mm; background:#edf3f8; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:18mm 0 16mm; border-right:.4mm solid #d6e2ec; }
+.ta-badge { width:52mm; height:52mm; border-radius:50%; background:#1769aa; display:grid; place-items:center; box-shadow:0 0 0 3mm #fff, 0 0 0 4mm #1769aa; }
+.ta-badge-in { text-align:center; color:#fff; font-weight:700; font-size:8.5pt; letter-spacing:.2em; } .ta-badge-in b { display:block; font-size:28pt; letter-spacing:0; line-height:1.1; }
+.ta .logo { width:44mm; height:20mm; object-fit:contain; } .ta .qr { width:26mm; height:26mm; }
+.ta-right { flex:1; padding:20mm 22mm 16mm; position:relative; }
+.ta-kicker { font-size:9pt; text-transform:uppercase; letter-spacing:.2em; color:#1769aa; font-weight:700; }
+.ta h1 { font-family:'Oswald', sans-serif; font-weight:600; font-size:30pt; margin:3mm 0 9mm; text-transform:uppercase; letter-spacing:.02em; }
+.ta-pre { margin:0; color:#58718a; font-size:12pt; }
+.ta-name { font-size:30pt; font-weight:700; height:15mm; margin:2mm 0 4mm; }
+.ta p { font-size:12.5pt; line-height:1.55; }
+.ta-skill { display:inline-flex; gap:4mm; align-items:center; border:.4mm solid #1769aa; border-radius:20mm; padding:2mm 6mm; margin-top:2mm; }
+.ta-skill span { font-size:8.5pt; text-transform:uppercase; letter-spacing:.14em; color:#58718a; } .ta-skill b { color:#1769aa; font-size:12pt; }
+.ta-foot { position:absolute; left:22mm; right:22mm; bottom:16mm; display:flex; justify-content:space-between; align-items:flex-end; font-size:10pt; }
+.ta .serial { font-size:8pt; color:#58718a; }
+.ta-sig { text-align:center; } .ta-sig span { display:block; border-top:.3mm solid #183b56; padding-top:1mm; font-weight:600; }
+.ta .sig-img { width:46mm; height:18mm; object-fit:contain; } .ta .stamp { width:26mm; height:26mm; object-fit:contain; }

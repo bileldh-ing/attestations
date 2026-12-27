@@ -1,0 +1,18 @@
+.pq { position:absolute; inset:0; display:flex; font-family:'Inter', sans-serif; color:#183b56; }
+.pq-side { width:16mm; background:repeating-linear-gradient(135deg,#1769aa 0 4mm,#183b56 4mm 8mm); }
+.pq-main { flex:1; padding:16mm 18mm; position:relative; }
+.pq-head { display:flex; justify-content:space-between; align-items:center; }
+.pq .logo { width:38mm; height:18mm; object-fit:contain; object-position:left; }
+.pq-num { font-size:8pt; color:#58718a; text-align:right; } .pq-num b { display:block; font-size:11pt; color:#183b56; }
+.pq-label { margin-top:16mm; font-size:9pt; letter-spacing:.25em; text-transform:uppercase; color:#1769aa; font-weight:700; }
+.pq h1 { font-family:'Lora', serif; font-size:24pt; margin:3mm 0 8mm; line-height:1.2; }
+.pq-pre { margin:0; color:#58718a; }
+.pq-name { font-size:24pt; font-weight:700; height:13mm; margin:1mm 0 1mm; }
+.pq-cin { margin:0 0 8mm; color:#58718a; font-size:10pt; }
+.pq-table { width:100%; border-collapse:collapse; font-size:10.5pt; }
+.pq-table th { text-align:left; font-weight:500; color:#58718a; width:56mm; padding:2.6mm 3mm; background:#f7fafc; border:.3mm solid #e2eaf1; }
+.pq-table td { padding:2.6mm 3mm; border:.3mm solid #e2eaf1; font-weight:600; }
+.pq-note { font-size:10pt; color:#4a6378; margin-top:7mm; line-height:1.5; }
+.pq-foot { position:absolute; left:18mm; right:18mm; bottom:14mm; display:flex; justify-content:space-between; align-items:flex-end; }
+.pq .qr { width:24mm; height:24mm; } .pq-sig { text-align:center; font-size:10pt; font-weight:600; } .pq-sig span { display:block; border-top:.3mm solid #183b56; padding-top:1mm; }
+.pq .sig-img { width:46mm; height:20mm; object-fit:contain; } .pq .stamp { width:28mm; height:28mm; object-fit:contain; }

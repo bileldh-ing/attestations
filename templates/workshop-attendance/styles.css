@@ -1,0 +1,15 @@
+.wa { position:absolute; inset:0; background:#edf3f8; font-family:'Inter', sans-serif; color:#183b56; }
+.wa-card { position:absolute; inset:14mm; background:#fff; border-radius:5mm; border:.4mm solid #d6e2ec; padding:16mm 20mm; }
+.wa-top { display:flex; justify-content:space-between; align-items:center; }
+.wa-tag { background:#1769aa; color:#fff; font-weight:700; font-size:10pt; letter-spacing:.12em; text-transform:uppercase; padding:2.5mm 5mm; border-radius:20mm; }
+.wa .logo { width:38mm; height:16mm; object-fit:contain; object-position:right; }
+.wa-name { font-size:34pt; font-weight:700; height:17mm; margin:14mm 0 2mm; letter-spacing:-.01em; }
+.wa p { margin:0; color:#58718a; font-size:12pt; }
+.wa-event { font-family:'Lora', serif; font-style:italic; font-size:19pt; margin:3mm 0 10mm; }
+.wa-strip { display:grid; grid-template-columns:repeat(4,1fr); border-top:.4mm solid #d6e2ec; border-bottom:.4mm solid #d6e2ec; }
+.wa-strip div { padding:4mm 3mm; font-weight:600; font-size:11pt; border-right:.4mm solid #edf3f8; } .wa-strip div:last-child { border-right:0; }
+.wa-strip span { display:block; font-size:7.5pt; text-transform:uppercase; letter-spacing:.14em; color:#58718a; font-weight:500; margin-bottom:1mm; }
+.wa-foot { position:absolute; left:20mm; right:20mm; bottom:14mm; display:flex; align-items:flex-end; gap:6mm; }
+.wa .qr { width:22mm; height:22mm; } .wa-serial { font-size:8pt; color:#58718a; flex:1; } .wa .serial { color:#183b56; font-weight:700; }
+.wa-sig { text-align:center; font-size:10pt; font-weight:600; } .wa-sig span { display:block; border-top:.3mm solid #183b56; padding-top:1mm; }
+.wa .sig-img { width:44mm; height:16mm; object-fit:contain; } .wa .stamp { width:24mm; height:24mm; object-fit:contain; }

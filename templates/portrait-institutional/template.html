@@ -1,0 +1,12 @@
+<div class="pt">
+  <header class="pt-head"><div>République Tunisienne<br>{{ETABLISSEMENT}}</div><img data-att="logo" class="logo" alt="Logo de l'établissement"></header>
+  <div class="pt-ref"><span>Réf. : <span class="serial">N° {{NUMERO_ATTESTATION}}</span></span><span>{{LIEU}}, le {{DATE_GENERATION}}</span></div>
+  <h1>Attestation de travail</h1>
+  <div class="pt-obj"><b>Objet :</b> attestation de fonction</div>
+  <p>Le soussigné, <b>{{SIGNATAIRE}}</b>, atteste par la présente que :</p>
+  <table class="pt-id"><tr><th>Nom et prénom</th><td><div class="pt-name" data-fit>{{CIVILITE}} {{NOM}} {{PRENOM}}</div></td></tr><tr><th>CIN</th><td>{{CIN}}</td></tr><tr><th>Fonction</th><td>{{FONCTION}}</td></tr><tr><th>Date de prise de fonction</th><td>{{DATE_DEBUT}}</td></tr></table>
+  {{IF:FONCTION=Enseignant}}<p>exerce en qualité d'enseignant(e) au sein de notre établissement et assure les charges pédagogiques qui lui sont confiées.</p>{{ELSE}}<p>exerce ses fonctions au sein de notre établissement à la date de délivrance de la présente.</p>{{ENDIF}}
+  <p>Cette attestation est délivrée à l'intéressé(e) sur sa demande pour servir et valoir ce que de droit.</p>
+  <div class="pt-visa"><span>Le Directeur</span><img data-att="signature" class="sig-img" alt="Signature"><img data-att="stamp" class="stamp" alt="Cachet officiel"></div>
+  <img data-att="qr" class="qr" alt="QR code de vérification">
+</div>

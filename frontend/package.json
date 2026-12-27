@@ -1,0 +1,29 @@
+{
+  "name": "attestations-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bundles locaux pour l'éditeur GrapesJS et le scanner QR (@zxing/browser).",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@zxing/browser": "0.1.5",
+    "@zxing/library": "0.21.3",
+    "grapesjs": "0.22.14"
+  },
+  "devDependencies": {
+    "@fontsource/amiri": "^6.0.0",
+    "@fontsource/cinzel": "^6.0.0",
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/eb-garamond": "^6.0.1",
+    "@fontsource/great-vibes": "^6.0.2",
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/lora": "^6.0.1",
+    "@fontsource/montserrat": "^6.0.1",
+    "@fontsource/noto-naskh-arabic": "^6.0.0",
+    "@fontsource/oswald": "^6.0.1",
+    "@fontsource/playfair-display": "^6.0.1",
+    "@fontsource/source-sans-3": "^6.0.1",
+    "esbuild": "0.25.0"
+  }
+}

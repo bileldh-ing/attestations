@@ -1,0 +1,47 @@
+{
+  "id": "academic-classic",
+  "name": "Academic Classic",
+  "version": "1.0.0",
+  "description": "Attestation universitaire sobre : double filet, titre en petites capitales, texte justifié.",
+  "category": "Académique",
+  "tags": [
+    "scolarité",
+    "université",
+    "sobre"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "ETABLISSEMENT",
+    "NUMERO_ATTESTATION",
+    "CIVILITE",
+    "PRENOM",
+    "NOM",
+    "CIN",
+    "SPECIALITE",
+    "ANNEE_UNIVERSITAIRE",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter",
+    "Cinzel",
+    "EB Garamond"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 1
+}

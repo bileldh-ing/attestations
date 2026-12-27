@@ -1,0 +1,16 @@
+.ac { position:absolute; inset:10mm; border:1.2mm double #183b56; padding:14mm 16mm; font-family:'EB Garamond', serif; color:#1b2733; font-size:12.5pt; line-height:1.55; }
+.ac-head { display:flex; align-items:center; justify-content:space-between; gap:6mm; }
+.ac .logo { width:34mm; height:20mm; object-fit:contain; }
+.ac-inst { flex:1; text-align:center; font-variant:small-caps; letter-spacing:.06em; }
+.ac-rep { font-size:10pt; color:#4a5a6a; } .ac-min { font-size:13pt; font-weight:600; color:#183b56; }
+.ac .serial { font-family:'Inter', sans-serif; font-size:7.5pt; color:#4a5a6a; width:34mm; text-align:right; }
+.ac-title { margin:18mm 0 4mm; text-align:center; font-family:'Cinzel', serif; font-size:24pt; letter-spacing:.08em; color:#183b56; font-weight:700; }
+.ac-rule { width:46mm; height:.6mm; background:#1769aa; margin:0 auto 12mm; }
+.ac-text { text-align:justify; margin:0 0 5mm; }
+.ac-name { text-align:center; font-size:20pt; font-weight:600; margin:2mm 0 6mm; height:12mm; color:#183b56; }
+.ac-date { text-align:right; margin-top:12mm; font-style:italic; }
+.ac-foot { position:absolute; left:16mm; right:16mm; bottom:12mm; display:flex; align-items:flex-end; justify-content:space-between; }
+.ac .qr { width:24mm; height:24mm; }
+.ac-sign { text-align:center; } .ac-role { font-weight:600; margin-bottom:2mm; }
+.ac .sig-img { width:44mm; height:22mm; object-fit:contain; }
+.ac .stamp { width:28mm; height:28mm; object-fit:contain; }

@@ -1,0 +1,46 @@
+{
+  "id": "scientific-conference",
+  "name": "Scientific Conference",
+  "version": "1.0.0",
+  "description": "Certificat de communication scientifique : colonnes, titre de l'intervention et comité d'organisation.",
+  "category": "Événement",
+  "tags": [
+    "conférence",
+    "recherche",
+    "communication"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "EVENEMENT",
+    "LIEU",
+    "DATE_DEBUT",
+    "NUMERO_ATTESTATION",
+    "CIVILITE",
+    "PRENOM",
+    "NOM",
+    "ETABLISSEMENT",
+    "FORMATION",
+    "SIGNATAIRE",
+    "DATE_GENERATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter",
+    "Lora"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 14
+}

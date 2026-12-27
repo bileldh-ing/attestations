@@ -1,0 +1,45 @@
+{
+  "id": "workshop-attendance",
+  "name": "Workshop Attendance",
+  "version": "1.0.0",
+  "description": "Attestation de présence à un atelier, style carte avec bande horodatée et pictogrammes typographiques.",
+  "category": "Événement",
+  "tags": [
+    "atelier",
+    "présence",
+    "événement"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "PRENOM",
+    "NOM",
+    "EVENEMENT",
+    "DATE_DEBUT",
+    "DUREE",
+    "LIEU",
+    "ETABLISSEMENT",
+    "NUMERO_ATTESTATION",
+    "DATE_GENERATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter",
+    "Lora"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 9
+}

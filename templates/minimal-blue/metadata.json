@@ -1,0 +1,42 @@
+{
+  "id": "minimal-blue",
+  "name": "Minimal Blue",
+  "version": "1.0.0",
+  "description": "Paysage minimaliste : grande typographie, accent bleu vertical, beaucoup d'espace blanc.",
+  "category": "Moderne",
+  "tags": [
+    "minimal",
+    "moderne",
+    "formation"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "NUMERO_ATTESTATION",
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "DUREE",
+    "DATE_GENERATION",
+    "LIEU",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 3
+}

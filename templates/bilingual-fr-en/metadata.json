@@ -1,0 +1,46 @@
+{
+  "id": "bilingual-fr-en",
+  "name": "Bilingual French / English",
+  "version": "1.0.0",
+  "description": "Certificat bilingue français/anglais avec titres superposés et légendes doubles.",
+  "category": "Bilingue",
+  "tags": [
+    "bilingue",
+    "anglais",
+    "international"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "DUREE",
+    "DATE_GENERATION",
+    "NUMERO_ATTESTATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Playfair Display",
+    "Inter"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 19,
+  "languages": [
+    "fr",
+    "en"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "modern-geometric",
+  "name": "Modern Geometric",
+  "version": "1.0.0",
+  "description": "Composition asymétrique de formes géométriques imprimables, titre massif et grille claire.",
+  "category": "Moderne",
+  "tags": [
+    "géométrique",
+    "moderne",
+    "atelier"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "DUREE",
+    "ETABLISSEMENT",
+    "DATE_GENERATION",
+    "LIEU",
+    "NUMERO_ATTESTATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Montserrat"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 5
+}

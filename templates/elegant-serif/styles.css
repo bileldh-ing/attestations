@@ -1,0 +1,15 @@
+.es { position:absolute; inset:0; padding:22mm 26mm; font-family:'Cormorant Garamond', serif; color:#22313f; text-align:center; }
+.es .logo { width:30mm; height:20mm; object-fit:contain; }
+.es-est { font-size:12pt; letter-spacing:.3em; text-transform:uppercase; margin-top:4mm; color:#4a5a6a; }
+.es h1 { font-size:46pt; font-weight:400; margin:16mm 0 4mm; letter-spacing:.04em; color:#183b56; }
+.es h1 span { font-family:'Great Vibes', cursive; font-size:70pt; color:#1769aa; margin-right:1mm; }
+.es-line { width:60mm; height:.3mm; background:#22313f; margin:0 auto 12mm; position:relative; }
+.es-line::after { content:"◆"; position:absolute; left:50%; top:50%; transform:translate(-50%,-55%); background:#fff; padding:0 2mm; font-size:8pt; color:#1769aa; }
+.es-lead { font-style:italic; font-size:15pt; margin:0; }
+.es-name { font-size:28pt; font-weight:600; height:15mm; margin:3mm 0 8mm; color:#183b56; letter-spacing:.02em; }
+.es-text { font-size:15pt; line-height:1.65; margin:0 4mm; text-align:justify; text-align-last:center; }
+.es-place { font-style:italic; font-size:14pt; margin-top:14mm; }
+.es-foot { position:absolute; left:26mm; right:26mm; bottom:22mm; display:flex; justify-content:space-between; align-items:flex-end; }
+.es-sig { font-size:13pt; } .es-sig span { display:block; border-top:.3mm solid #22313f; padding-top:1.5mm; min-width:60mm; }
+.es .sig-img { width:50mm; height:22mm; object-fit:contain; } .es .stamp { width:28mm; height:28mm; object-fit:contain; } .es .qr { width:22mm; height:22mm; }
+.es-serial { position:absolute; left:0; right:0; bottom:10mm; font-family:'Inter', sans-serif; font-size:7.5pt; color:#58718a; }

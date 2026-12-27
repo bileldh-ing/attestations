@@ -1,0 +1,17 @@
+.ho { position:absolute; inset:0; background:#fffdf7; font-family:'EB Garamond', serif; color:#2b2416; }
+.ho-orn { position:absolute; inset:8mm; background:
+  repeating-linear-gradient(45deg, #183b56 0 2mm, transparent 2mm 4mm),
+  repeating-linear-gradient(-45deg, #b8962e 0 2mm, transparent 2mm 4mm); }
+.ho-inner { position:absolute; inset:15mm; background:#fffdf7; border:.8mm solid #183b56; outline:.3mm solid #b8962e; outline-offset:-2.5mm; }
+.ho-in { position:absolute; inset:24mm 34mm; text-align:center; }
+.ho .logo { width:30mm; height:16mm; object-fit:contain; }
+.ho h1 { font-family:'Cinzel', serif; font-size:32pt; letter-spacing:.1em; color:#183b56; margin:4mm 0 0; }
+.ho-div { color:#b8962e; letter-spacing:.8em; margin:2mm 0 6mm; }
+.ho-pre { margin:0; font-style:italic; font-size:15pt; }
+.ho-name { font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:600; font-size:38pt; color:#183b56; height:20mm; line-height:1.2; margin:1mm 0 3mm; }
+.ho-desc { font-size:15pt; line-height:1.5; margin:0 auto; max-width:190mm; }
+.ho-foot { position:absolute; left:0; right:0; bottom:0; display:flex; justify-content:space-between; align-items:flex-end; }
+.ho-c { width:70mm; font-size:13pt; font-style:italic; } .ho-c b { display:block; font-style:normal; border-top:.3mm solid #2b2416; padding-top:1mm; }
+.ho .sig-img { width:46mm; height:16mm; object-fit:contain; } .ho .stamp { width:28mm; height:28mm; object-fit:contain; }
+.ho .qr { position:absolute; right:20mm; top:20mm; width:19mm; height:19mm; }
+.ho-serial { position:absolute; left:21mm; top:21mm; font-family:'Inter', sans-serif; font-size:7pt; color:#58718a; }

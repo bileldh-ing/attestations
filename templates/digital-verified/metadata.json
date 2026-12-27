@@ -1,0 +1,41 @@
+{
+  "id": "digital-verified",
+  "name": "Digital Verified Certificate",
+  "version": "1.0.0",
+  "description": "Certificat orienté vérification : QR mis en avant, bloc d'authenticité et empreinte du numéro de série.",
+  "category": "Numérique",
+  "tags": [
+    "numérique",
+    "vérifiable",
+    "QR"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "FORMATION",
+    "PRENOM",
+    "NOM",
+    "ETABLISSEMENT",
+    "DATE_GENERATION",
+    "SIGNATAIRE",
+    "NUMERO_ATTESTATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 24
+}

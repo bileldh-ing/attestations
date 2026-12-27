@@ -1,0 +1,45 @@
+{
+  "id": "training-achievement",
+  "name": "Training Achievement",
+  "version": "1.0.0",
+  "description": "Badge circulaire de réussite, grande échelle typographique et barre de compétences validées.",
+  "category": "Formation",
+  "tags": [
+    "formation",
+    "badge",
+    "compétences"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "ANNEE_UNIVERSITAIRE",
+    "ETABLISSEMENT",
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "MENTION",
+    "LIEU",
+    "DATE_GENERATION",
+    "NUMERO_ATTESTATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Source Sans 3",
+    "Oswald"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 8
+}

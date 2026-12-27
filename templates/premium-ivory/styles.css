@@ -1,0 +1,13 @@
+.pi { position:absolute; inset:0; background:#fbf6ea; font-family:'Playfair Display', serif; color:#3a2a22; }
+.pi-frame { position:absolute; inset:12mm; border:.5mm solid #7a2734; outline:.25mm solid #7a2734; outline-offset:-3mm; padding:18mm 18mm; text-align:center; }
+.pi .logo { width:32mm; height:22mm; object-fit:contain; }
+.pi-est { font-size:10pt; letter-spacing:.25em; text-transform:uppercase; color:#7a2734; margin-top:4mm; font-family:'Inter', sans-serif; }
+.pi h1 { font-size:42pt; font-weight:400; font-style:italic; margin:12mm 0 0; color:#3a2a22; }
+.pi-orn { color:#7a2734; font-size:18pt; margin:1mm 0 10mm; }
+.pi-c { font-size:13pt; line-height:1.7; margin:0 6mm 6mm; }
+.pi-name { font-size:26pt; font-weight:700; color:#7a2734; height:14mm; margin:2mm 0 8mm; }
+.pi-date { font-style:italic; margin-top:12mm; font-size:12pt; }
+.pi-foot { position:absolute; left:18mm; right:18mm; bottom:20mm; display:flex; justify-content:space-between; align-items:flex-end; }
+.pi-sig { text-align:center; font-size:11pt; } .pi-sig span { display:block; border-top:.3mm solid #7a2734; padding-top:1.5mm; min-width:56mm; }
+.pi .sig-img { width:50mm; height:22mm; object-fit:contain; } .pi .stamp { width:28mm; height:28mm; object-fit:contain; } .pi .qr { width:23mm; height:23mm; }
+.pi-serial { position:absolute; left:0; right:0; bottom:7mm; font-family:'Inter', sans-serif; font-size:7.5pt; color:#7a5a50; }

@@ -1,0 +1,13 @@
+.cg { position:absolute; inset:0; font-family:'Montserrat', sans-serif; color:#183b56; }
+.cg-bg { position:absolute; inset:0; background:linear-gradient(125deg, #0f3d66 0%, #1769aa 45%, #4f9ad4 100%); }
+.cg-card { position:absolute; inset:16mm 20mm; background:#fff; border-radius:6mm; padding:14mm 18mm; }
+.cg-head { display:flex; justify-content:space-between; align-items:center; }
+.cg .logo { width:38mm; height:16mm; object-fit:contain; object-position:left; }
+.cg-chip { font-size:8.5pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#1769aa; background:#edf3f8; padding:2mm 4mm; border-radius:20mm; }
+.cg h1 { font-size:22pt; font-weight:600; margin:12mm 0 4mm; color:#1769aa; }
+.cg-name { font-size:40pt; font-weight:800; height:20mm; letter-spacing:-.02em; margin:0 0 4mm; background:linear-gradient(90deg,#0f3d66,#1769aa); -webkit-background-clip:text; background-clip:text; color:#1769aa; -webkit-text-fill-color:transparent; }
+.cg p { font-size:12.5pt; line-height:1.6; margin:0; max-width:200mm; }
+.cg-foot { position:absolute; left:18mm; right:18mm; bottom:12mm; display:flex; align-items:flex-end; gap:9mm; }
+.cg-meta b { display:block; font-size:11pt; } .cg-meta span { font-size:8pt; text-transform:uppercase; letter-spacing:.12em; color:#58718a; }
+.cg-sig { margin-left:auto; text-align:center; font-size:10pt; font-weight:600; } .cg-sig span { display:block; border-top:.3mm solid #183b56; padding-top:1mm; }
+.cg .sig-img { width:44mm; height:16mm; object-fit:contain; } .cg .stamp { width:24mm; height:24mm; object-fit:contain; } .cg .qr { width:23mm; height:23mm; }

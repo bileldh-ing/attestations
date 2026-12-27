@@ -1,0 +1,12 @@
+.mm { position:absolute; inset:0; padding:16mm 18mm; font-family:'Inter', sans-serif; color:#000; background:#fff; }
+.mm-top { display:flex; justify-content:space-between; font-size:8.5pt; font-weight:700; text-transform:uppercase; letter-spacing:.1em; border-bottom:1mm solid #000; padding-bottom:3mm; }
+.mm .serial { font-weight:500; }
+.mm-big { font-size:72pt; font-weight:700; line-height:.88; letter-spacing:-.04em; margin:12mm 0 12mm; }
+.mm-grid { display:grid; grid-template-columns:38mm 1fr; border-top:.4mm solid #000; }
+.mm-k, .mm-v { padding:4mm 0; border-bottom:.4mm solid #000; } .mm-k { font-size:8.5pt; text-transform:uppercase; letter-spacing:.14em; font-weight:700; padding-top:5mm; }
+.mm-v { font-size:13pt; font-weight:500; } .mm-name { font-size:20pt; font-weight:700; height:9mm; }
+.mm-text { font-size:10pt; color:#333; margin-top:8mm; max-width:140mm; line-height:1.5; }
+.mm-foot { position:absolute; left:18mm; right:18mm; bottom:14mm; display:flex; align-items:flex-end; gap:6mm; }
+.mm .logo { width:32mm; height:16mm; object-fit:contain; object-position:left; filter:grayscale(1); } .mm .qr { width:24mm; height:24mm; }
+.mm-sig { margin-left:auto; text-align:center; font-size:10pt; font-weight:700; } .mm-sig span { display:block; border-top:.5mm solid #000; padding-top:1mm; }
+.mm .sig-img { width:46mm; height:18mm; object-fit:contain; filter:grayscale(1); } .mm .stamp { width:26mm; height:26mm; object-fit:contain; filter:grayscale(1); }

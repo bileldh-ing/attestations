@@ -1,0 +1,53 @@
+{
+  "id": "bilingual-fr-ar",
+  "name": "Bilingual French / Arabic",
+  "version": "1.0.0",
+  "description": "Attestation bilingue : colonnes français (LTR) et arabe (RTL) en miroir, police Amiri.",
+  "category": "Bilingue",
+  "tags": [
+    "bilingue",
+    "arabe",
+    "officiel"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "ETABLISSEMENT",
+    "ETABLISSEMENT_AR",
+    "PRENOM",
+    "NOM",
+    "CIN",
+    "SPECIALITE",
+    "ANNEE_UNIVERSITAIRE",
+    "SPECIALITE_AR",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE",
+    "NUMERO_ATTESTATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Amiri",
+    "Noto Naskh Arabic",
+    "Lora",
+    "Source Sans 3"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 18,
+  "languages": [
+    "fr",
+    "ar"
+  ]
+}

@@ -1,0 +1,15 @@
+.pc { position:absolute; inset:0; font-family:'Source Sans 3', sans-serif; color:#183b56; background:#fff; overflow:hidden; }
+.pc-wave { position:absolute; left:-20%; right:-20%; top:-120mm; height:170mm; border-radius:50%; background:#1769aa; }
+.pc-wave2 { position:absolute; left:-10%; right:-30%; top:-128mm; height:170mm; border-radius:50%; background:#183b56; opacity:.9; }
+.pc-head { position:absolute; left:20mm; right:20mm; top:12mm; display:flex; justify-content:space-between; align-items:center; }
+.pc .logo { width:38mm; height:18mm; object-fit:contain; object-position:left; background:#fff; border-radius:2mm; padding:1.5mm; }
+.pc .serial { color:#dbe8f3; font-size:8pt; }
+.pc-main { position:absolute; left:30mm; right:30mm; top:62mm; text-align:center; }
+.pc h1 { font-family:'Playfair Display', serif; font-size:32pt; margin:0 0 8mm; color:#183b56; }
+.pc-pre { margin:0; font-size:13pt; color:#58718a; }
+.pc-name { font-size:32pt; font-weight:700; height:16mm; color:#1769aa; margin:2mm 0 4mm; }
+.pc-desc { font-size:13pt; line-height:1.6; margin:0 auto; max-width:200mm; }
+.pc-foot { position:absolute; left:24mm; right:24mm; bottom:14mm; display:flex; align-items:flex-end; justify-content:space-between; }
+.pc .qr { width:24mm; height:24mm; } .pc-sig { text-align:center; font-weight:600; } .pc-sig span { display:block; border-top:.3mm solid #183b56; padding-top:1mm; min-width:56mm; }
+.pc .sig-img { width:46mm; height:18mm; object-fit:contain; } .pc .stamp { width:26mm; height:26mm; object-fit:contain; }
+.pc-date { text-align:right; font-size:10pt; color:#58718a; } .pc-date b { color:#183b56; font-size:12pt; }

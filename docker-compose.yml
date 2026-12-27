@@ -1,0 +1,86 @@
+# Production sur VPS (OVHcloud ou autre) : seuls les ports 80/443 de Caddy sont publiés.
+# Préparation : cp .env.example .env && éditer PUBLIC_DOMAIN / PUBLIC_BASE_URL / ACME_EMAIL.
+name: attestations
+
+x-app-common: &app-common
+  build: .
+  image: attestations-app:latest
+  env_file: .env
+  environment:
+    APP_ENV: production
+    DATA_DIR: /app/data
+    GENERATED_DIR: /app/generated
+    AUTO_MIGRATE: "false"
+    HOME: /tmp
+  volumes:
+    - app-data:/app/data
+    - app-generated:/app/generated
+  restart: unless-stopped
+  read_only: true
+  tmpfs:
+    - /tmp:size=512m
+  security_opt:
+    - no-new-privileges:true
+  cap_drop: [ALL]
+  networks: [internal]
+
+services:
+  migrate:
+    <<: *app-common
+    command: ["python", "-m", "scripts.db_upgrade"]
+    restart: "no"
+
+  app:
+    <<: *app-common
+    command: ["streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]
+    shm_size: "512m"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8501/_stcore/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
+
+  auth:
+    <<: *app-common
+    command: ["uvicorn", "auth_api.main:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers",
+              "--forwarded-allow-ips", "*", "--no-server-header"]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/auth/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  caddy:
+    image: caddy:2.10-alpine
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+      auth:
+        condition: service_healthy
+    networks: [internal]
+
+volumes:
+  app-data:
+  app-generated:
+  caddy-data:
+  caddy-config:
+
+networks:
+  internal:

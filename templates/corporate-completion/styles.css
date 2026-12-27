@@ -1,0 +1,15 @@
+.cc { position:absolute; inset:0; font-family:'Inter', sans-serif; color:#1d2b38; font-size:11pt; }
+.cc-head { display:flex; align-items:center; justify-content:space-between; padding:14mm 18mm 8mm; border-bottom:1.6mm solid #1769aa; }
+.cc .logo { width:40mm; height:18mm; object-fit:contain; object-position:left; }
+.cc-co { text-align:right; font-weight:700; font-size:13pt; color:#183b56; } .cc-co span { display:block; font-weight:400; font-size:9pt; color:#58718a; }
+.cc-ribbon { margin:12mm 18mm 0; padding:5mm 7mm; background:#183b56; color:#fff; font-size:17pt; font-weight:700; letter-spacing:.01em; }
+.cc-body { padding:8mm 18mm; line-height:1.55; }
+.cc-name { font-size:21pt; font-weight:700; color:#1769aa; height:12mm; margin:1mm 0 5mm; }
+.cc-box { display:grid; gap:3mm; background:#edf3f8; border-left:1.2mm solid #1769aa; padding:5mm 6mm; margin:4mm 0 7mm; }
+.cc-box span { display:block; font-size:8pt; text-transform:uppercase; letter-spacing:.12em; color:#58718a; } .cc-box b { font-size:11.5pt; }
+.cc-date { margin-top:8mm; }
+.cc-sign { display:flex; justify-content:flex-end; align-items:flex-end; gap:8mm; margin-top:4mm; }
+.cc-sign div { text-align:center; } .cc-sign span { display:block; font-weight:600; border-top:.3mm solid #1d2b38; padding-top:1.5mm; }
+.cc .sig-img { width:48mm; height:22mm; object-fit:contain; } .cc .stamp { width:28mm; height:28mm; object-fit:contain; }
+.cc-foot { position:absolute; left:18mm; right:18mm; bottom:10mm; display:flex; gap:5mm; align-items:center; font-size:8pt; color:#58718a; border-top:.3mm solid #d6e2ec; padding-top:4mm; }
+.cc .qr { width:20mm; height:20mm; } .cc .serial { font-weight:700; color:#183b56; }

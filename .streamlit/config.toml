@@ -1,0 +1,24 @@
+[theme]
+base = "light"
+primaryColor = "#1769aa"
+backgroundColor = "#f7fafc"
+secondaryBackgroundColor = "#edf3f8"
+textColor = "#183b56"
+baseRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "1rem"
+
+[server]
+# Sert ./static sous /app/static (bundles locaux GrapesJS et @zxing/browser).
+enableStaticServing = true
+maxUploadSize = 25
+enableXsrfProtection = true
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

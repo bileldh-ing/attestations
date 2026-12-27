@@ -1,0 +1,10 @@
+# Surcharge pour VPS hébergeant déjà un reverse proxy Nginx sur les ports 80/443.
+# Usage : docker compose -f docker-compose.yml -f docker-compose.vps.yml up -d --build
+services:
+  caddy:
+    ports: !override
+      - "127.0.0.1:${VPS_PROXY_PORT:-8082}:80"
+    volumes: !override
+      - ./deploy/Caddyfile.vps:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config

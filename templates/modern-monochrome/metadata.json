@@ -1,0 +1,44 @@
+{
+  "id": "modern-monochrome",
+  "name": "Modern Monochrome",
+  "version": "1.0.0",
+  "description": "Noir et blanc contemporain, contraste fort, grille suisse — économique à l'impression.",
+  "category": "Moderne",
+  "tags": [
+    "monochrome",
+    "suisse",
+    "économique"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "portrait"
+  },
+  "placeholders": [
+    "ETABLISSEMENT",
+    "NUMERO_ATTESTATION",
+    "PRENOM",
+    "NOM",
+    "FORMATION",
+    "DATE_DEBUT",
+    "DATE_FIN",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Inter"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 23
+}

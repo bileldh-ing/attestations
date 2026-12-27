@@ -1,0 +1,18 @@
+.mg { position:absolute; inset:0; overflow:hidden; font-family:'Montserrat', sans-serif; color:#183b56; background:#fff; }
+.mg-shape { position:absolute; }
+.mg-shape.s1 { right:-30mm; top:-40mm; width:130mm; height:130mm; background:#1769aa; transform:rotate(30deg); }
+.mg-shape.s2 { right:40mm; top:-20mm; width:40mm; height:40mm; border:4mm solid #edf3f8; border-radius:50%; }
+.mg-shape.s3 { left:-20mm; bottom:-28mm; width:80mm; height:80mm; background:#edf3f8; transform:rotate(45deg); }
+.mg-shape.s4 { right:0; bottom:0; width:92mm; height:6mm; background:#183b56; }
+.mg-content { position:absolute; left:24mm; top:20mm; width:178mm; }
+.mg .logo { width:34mm; height:14mm; object-fit:contain; object-position:left; }
+.mg h1 { font-size:44pt; font-weight:800; letter-spacing:.06em; margin:8mm 0 0; line-height:1; }
+.mg-sub { font-size:14pt; font-weight:600; color:#1769aa; letter-spacing:.3em; text-transform:uppercase; margin:2mm 0 12mm; }
+.mg-name { font-size:30pt; font-weight:800; height:15mm; border-left:2.5mm solid #1769aa; padding-left:5mm; margin-bottom:6mm; }
+.mg p { font-size:12pt; line-height:1.6; margin:0 0 10mm; font-weight:400; }
+.mg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:6mm; }
+.mg-grid b { display:block; font-size:11pt; } .mg-grid span { font-size:8pt; text-transform:uppercase; letter-spacing:.12em; color:#58718a; }
+.mg-side { position:absolute; right:22mm; bottom:20mm; width:60mm; display:flex; flex-direction:column; align-items:center; gap:4mm; }
+.mg .qr { width:26mm; height:26mm; background:#fff; padding:1mm; } .mg .stamp { width:28mm; height:28mm; object-fit:contain; }
+.mg-sig { text-align:center; font-size:10pt; font-weight:600; } .mg-sig span { display:block; border-top:.3mm solid #183b56; padding-top:1mm; }
+.mg .sig-img { width:48mm; height:18mm; object-fit:contain; }

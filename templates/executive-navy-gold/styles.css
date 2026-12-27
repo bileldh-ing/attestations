@@ -1,0 +1,20 @@
+.eng { position:absolute; inset:0; background:#0f2740; color:#f3ead2; font-family:'Cormorant Garamond', serif; }
+.eng-frame { position:absolute; inset:9mm; border:.7mm solid #c9a94b; }
+.eng-frame::after { content:""; position:absolute; inset:2.5mm; border:.25mm solid rgba(201,169,75,.7); }
+.eng-corner { position:absolute; width:16mm; height:16mm; border:1mm solid #c9a94b; }
+.eng-corner.tl { left:6mm; top:6mm; border-right:0; border-bottom:0; } .eng-corner.tr { right:6mm; top:6mm; border-left:0; border-bottom:0; }
+.eng-corner.bl { left:6mm; bottom:6mm; border-right:0; border-top:0; } .eng-corner.br { right:6mm; bottom:6mm; border-left:0; border-top:0; }
+.eng-in { position:absolute; inset:20mm 30mm; text-align:center; }
+.eng .logo { width:40mm; height:16mm; object-fit:contain; filter:brightness(1.05); }
+.eng-label { font-family:'Cinzel', serif; font-size:28pt; letter-spacing:.12em; color:#e3c770; margin-top:5mm; }
+.eng-orn { color:#c9a94b; letter-spacing:.6em; margin:3mm 0 6mm; font-size:10pt; }
+.eng-pre { font-style:italic; font-size:15pt; margin:0; }
+.eng-name { font-family:'Playfair Display', serif; font-style:italic; font-weight:700; font-size:36pt; color:#fff; height:22mm; line-height:1.2; margin:2mm 0 4mm; }
+.eng-desc { font-size:14.5pt; line-height:1.45; margin:0 auto; max-width:180mm; }
+.eng-foot { position:absolute; left:0; right:0; bottom:0; display:flex; justify-content:space-between; align-items:flex-end; }
+.eng-col { width:70mm; text-align:center; font-size:13pt; } .eng-col span { display:block; border-top:.3mm solid #c9a94b; padding-top:1.5mm; }
+.eng-col em { display:block; font-size:9pt; letter-spacing:.2em; text-transform:uppercase; color:#c9a94b; font-style:normal; margin-top:1mm; }
+.eng .sig-img { width:46mm; height:16mm; object-fit:contain; filter:invert(1) brightness(1.6); }
+.eng .stamp { width:30mm; height:30mm; object-fit:contain; }
+.eng .qr { position:absolute; right:16mm; top:16mm; width:20mm; height:20mm; background:#fff; padding:1mm; }
+.eng .serial { position:absolute; left:16mm; top:16mm; font-family:'Inter', sans-serif; font-size:7pt; color:#c9a94b; letter-spacing:.06em; }

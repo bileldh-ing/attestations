@@ -1,0 +1,16 @@
+.mb { position:absolute; inset:0; font-family:'Inter', sans-serif; color:#183b56; background:#fff; }
+.mb-accent { position:absolute; left:0; top:0; bottom:0; width:9mm; background:#1769aa; }
+.mb-top { position:absolute; left:28mm; right:22mm; top:16mm; display:flex; justify-content:space-between; align-items:center; }
+.mb .logo { width:36mm; height:16mm; object-fit:contain; object-position:left; }
+.mb .serial { font-size:8pt; color:#58718a; letter-spacing:.04em; }
+.mb-main { position:absolute; left:28mm; right:30mm; top:50mm; }
+.mb-label { font-size:11pt; letter-spacing:.35em; text-transform:uppercase; color:#1769aa; font-weight:700; }
+.mb h1 { margin:1mm 0 12mm; font-size:40pt; font-weight:500; letter-spacing:-.02em; }
+.mb-intro { margin:0; color:#58718a; font-size:11pt; }
+.mb-name { font-size:34pt; font-weight:700; height:17mm; margin:2mm 0 6mm; letter-spacing:-.01em; }
+.mb-desc { font-size:12.5pt; line-height:1.6; max-width:190mm; margin:0; }
+.mb-foot { position:absolute; left:28mm; right:22mm; bottom:16mm; display:flex; align-items:flex-end; gap:12mm; }
+.mb-meta { font-size:11pt; font-weight:600; } .mb-meta span { display:block; font-size:8pt; text-transform:uppercase; letter-spacing:.15em; color:#58718a; font-weight:500; margin-bottom:1.5mm; }
+.mb-sign { margin-left:auto; text-align:center; font-size:10pt; } .mb-sign span { display:block; border-top:.3mm solid #183b56; padding-top:1.5mm; }
+.mb .sig-img { width:46mm; height:18mm; object-fit:contain; }
+.mb .stamp { width:26mm; height:26mm; object-fit:contain; } .mb .qr { width:24mm; height:24mm; }

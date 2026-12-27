@@ -1,0 +1,46 @@
+{
+  "id": "heritage-ornamental",
+  "name": "Heritage Ornamental Border",
+  "version": "1.0.0",
+  "description": "Bordure ornementale géométrique d'inspiration patrimoniale, réalisée en CSS pur (aucune image tierce).",
+  "category": "Prestige",
+  "tags": [
+    "patrimoine",
+    "ornement",
+    "bordure"
+  ],
+  "author": "Hark (création originale pour le projet)",
+  "source_url": null,
+  "original": true,
+  "license": "LicenseRef-Project-Original",
+  "attribution": "Aucune attribution requise (polices : SIL OFL 1.1, voir THIRD_PARTY_NOTICES.md)",
+  "page": {
+    "size": "A4",
+    "orientation": "landscape"
+  },
+  "placeholders": [
+    "CIVILITE",
+    "PRENOM",
+    "NOM",
+    "EVENEMENT",
+    "ETABLISSEMENT",
+    "LIEU",
+    "DATE_GENERATION",
+    "SIGNATAIRE",
+    "NUMERO_ATTESTATION"
+  ],
+  "special_slots": [
+    "logo",
+    "signature",
+    "stamp",
+    "qr"
+  ],
+  "fonts": [
+    "Cormorant Garamond",
+    "Inter",
+    "Cinzel",
+    "EB Garamond"
+  ],
+  "thumbnail": "thumbnail.png",
+  "order": 22
+}
