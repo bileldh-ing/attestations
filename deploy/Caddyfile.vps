@@ -8,6 +8,16 @@
 http://:80 {
 	encode zstd gzip
 
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(self), microphone=(), geolocation=(), payment=()"
+		Cross-Origin-Opener-Policy "same-origin"
+		X-Frame-Options "SAMEORIGIN"
+		-Server
+	}
+
 	request_body {
 		max_size 30MB
 	}
@@ -18,5 +28,10 @@ http://:80 {
 
 	handle {
 		reverse_proxy app:8501
+	}
+
+	log {
+		output stdout
+		format json
 	}
 }
