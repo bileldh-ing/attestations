@@ -120,6 +120,16 @@ _CSS = """
 .attx-dialog textarea { min-height:180px; font-family:"DejaVu Sans Mono",monospace; font-size:.78rem; border:1px solid var(--b); border-radius:.4rem; padding:.5rem; }
 .attx-dialog iframe { width:100%; height:70vh; border:1px solid var(--b); border-radius:.4rem; background:#dfe7ee; }
 .attx-actions { display:flex; justify-content:flex-end; gap:.5rem; margin-top:.6rem; } .attx-warn { color:#9b1c1c; font-size:.82rem; }
+@media (max-width: 960px) {
+  .attx { height:auto; min-height:700px; }
+  .attx-top { gap:.35rem .5rem; }
+  .attx-group { flex-wrap:wrap; }
+  .attx-group.right { margin-left:0; width:100%; justify-content:flex-start; }
+  .attx-body { grid-template-columns:1fr; grid-template-rows:auto minmax(360px, 52vh) auto; }
+  .attx-left, .attx-right { max-height:220px; border-right:0; border-left:0; }
+  .attx-left { border-bottom:1px solid var(--b); }
+  .attx-right { border-top:1px solid var(--b); }
+}
 """
 
 _JS = r"""

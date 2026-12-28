@@ -22,9 +22,13 @@ _HTML = """
 
 _CSS = """
 :host { display:block; }
-.auth-card { box-sizing:border-box; max-width:420px; margin:2.5rem auto; padding:2rem 2rem 1.5rem;
+.auth-card { box-sizing:border-box; max-width:420px; width:100%; margin:1.25rem auto; padding:2rem 2rem 1.5rem;
   background:#fff; border:1px solid #d6e2ec; border-radius:.75rem; color:#183b56;
   box-shadow:0 10px 30px rgba(24,59,86,.08); font-family:"Source Sans 3","Source Sans Pro",system-ui,sans-serif; }
+@media (max-width: 520px) {
+  .auth-card { margin:.25rem auto; padding:1.3rem 1.05rem 1.1rem; border-radius:.65rem; }
+  .brand { font-size:1.2rem; }
+}
 .brand { display:flex; align-items:center; gap:.6rem; font-size:1.35rem; font-weight:700; letter-spacing:-.01em; }
 .logo { display:inline-grid; place-items:center; width:2.1rem; height:2.1rem; border-radius:.5rem;
   background:#1769aa; color:#fff; font-size:1.1rem; }
