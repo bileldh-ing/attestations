@@ -32,13 +32,10 @@ verify_page = st.Page("app_pages/verify.py", title="Vérifier une attestation", 
 invitation_page = st.Page("app_pages/invitation.py", title="Activation du compte", icon=":material/key:", url_path="invitation",
                           visibility="hidden")
 
-skip_title_pages = {invitation_page}
 if principal is None:
-    login_page = st.Page("app_pages/login.py", title="Connexion", icon=":material/login:", url_path="login", default=True)
-    skip_title_pages.add(login_page)
     pages = {
         "": [
-            login_page,
+            st.Page("app_pages/login.py", title="Connexion", icon=":material/login:", url_path="login", default=True),
             verify_page,
             invitation_page,
         ]
@@ -88,6 +85,6 @@ with st.sidebar:
         )
         logout_button()
 
-if page not in skip_title_pages:
+if page is not invitation_page:
     st.title(page.title, anchor=False)
 page.run()
